@@ -1,4 +1,4 @@
-# ### # Welkom bij de Woordwijs wiki!
+# Welkom bij de Woordwijs wiki
 ***
 
 Overdrachtsdocument – Woordwijs
