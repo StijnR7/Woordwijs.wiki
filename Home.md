@@ -1,4 +1,4 @@
-Welcome to the Woordwijs wiki!
+Welkom bij de Woordwijs wiki!
 
 Overdrachtsdocument – Woordwijs
 Projectnaam: Woordwijs
