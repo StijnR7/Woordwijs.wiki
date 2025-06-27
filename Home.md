@@ -1,7 +1,7 @@
 Welcome to the Woordwijs wiki!
 
 Overdrachtsdocument – Woordwijs
-Projectnaam: OOP3 Blackjack
+Projectnaam: Woordwijs
 Overdrager: Loek van de Loo, Stijn Reits, Wout Schiks
 
 
