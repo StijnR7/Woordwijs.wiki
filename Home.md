@@ -21,3 +21,12 @@ Openstaande taken:
 Belangrijke bestanden:
 * Projectdocumentatie 
 * Design schetsen ("design" map in de git repository)
+
+### Opstarten database
+1. dsfg
+1. sdfg
+1. sdfg
+1. sdfg
+1. sdfg
+1. sdfg
+
