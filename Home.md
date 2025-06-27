@@ -1,12 +1,9 @@
 Welkom bij de Woordwijs wiki!
+***
 
 Overdrachtsdocument – Woordwijs
 Projectnaam: Woordwijs
 Overdrager: Loek van de Loo, Stijn Reits, Wout Schiks
-
-***
-
-
 
 Doel overdracht:
 Zorgen voor een soepele overgang van het project Woordwijs naar de nieuwe verantwoordelijke partij.
