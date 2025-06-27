@@ -23,10 +23,10 @@ Belangrijke bestanden:
 * Design schetsen ("design" map in de git repository)
 
 ### Opstarten database
-1. dsfg
-1. sdfg
-1. sdfg
-1. sdfg
-1. sdfg
-1. sdfg
+* open terminal
+* ga naar \woordwijs\Woordwijs\server
+* node index.js
+* open een andere terminal
+* ga naar \woordwijs\Woordwijs
+* npm run dev
 
